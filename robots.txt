@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kantormmp5-blip.github.io/mmp-construction/sitemap.xml
